@@ -1,4 +1,4 @@
-# Candidates — Wi-Fi Dies, One Sentence: The Funny Backup Plan
+# Candidates v2 — Wi-Fi Dies, One Sentence: The Funny Backup Plan
 
 Slug: `u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8`
 Gate: `/output/entry.txt` UTF-8, 1–240 characters, not only white space.
@@ -9,97 +9,110 @@ C3 one sentence, no links, account names, personal details, file references;
 C4 reads cleanly aloud, crisp wording, no filler;
 C5 repeatable to a friend. Shock alone earns little; length alone counts for nothing.
 
-Method (copywriter skill, read fully, methodology only): 25 candidates
-before choosing — the first 10 are obvious, winners hide in 15–25 —
-clarity over cleverness, then a 5-pass edit, passes never combined.
-Method (eval-frameworks skill, read fully, methodology only): sliced
-rubric per criterion, never aggregate-only; head-to-head gate between
-finalists; internal simulation only, not the house judge.
+Why v2: v1 ("my family becomes the internet: Dad buffers, Mum
+did-you-mean, cat targets ads") fell from round 1 rank 1025/4209 to
+round 2 rank 3428/5693. The family-as-internet premise is exactly the
+kind of line a comedy editor has read a thousand times, so v2 abandons
+that premise entirely instead of tweaking it.
 
-## 25 candidates
+Method (copywriter skill, read fully, methodology only): 25 fresh
+candidates before choosing — the first 10 are obvious, winners hide in
+15–25 — clarity over cleverness, then a 5-pass edit, passes never
+combined. Method (eval-frameworks skill, read fully, methodology
+only): sliced rubric per criterion, never aggregate-only; head-to-head
+gate between finalists and against v1; internal simulation only, not
+the house judge.
 
-1. When the Wi-Fi dies, I hold a candlelit funeral for the router, eulogise every buffering wheel, then make the mourners play charades until someone resurrects it by unplugging it.
-2. When the Wi-Fi dies, I declare the router a campfire, gather everyone round its blinking lights, and tell ghost stories about websites we once knew.
-3. When the Wi-Fi dies, I promote the houseplant to tech support, explain the problem slowly, and enjoy the same silence the provider was giving me.
-4. When the Wi-Fi dies, I unplug the router, plug in the toaster, and gather round the warm slots because at least something in this house still delivers.
-5. When the Wi-Fi dies, I open every window and shout my search queries at the neighbours until somebody yells back an answer.
-6. When the Wi-Fi dies, my family becomes the internet: Dad buffers mid-sentence, Mum keeps offering did-you-mean suggestions, and the cat targets ads by sitting on whatever I reach for.
-7. When the Wi-Fi dies, I rebuild the internet from relatives: my brother interrupts as pop-up ads and Grandma turns in slow circles as the loading spinner.
-8. When the Wi-Fi dies, I hold an emergency meeting where the router gets the only chair and we all wait outside its office like it owes us money.
-9. When the Wi-Fi dies, I name the router's one blinking light after a lighthouse and navigate the house by its last known signal.
-10. When the Wi-Fi dies, I set a place at the dinner table for the router, serve it electricity on a plate, and ask what we did wrong.
-11. When the Wi-Fi dies, I teach the dog to fetch, promote him to the fastest download in the house, and throw increasingly urgent sticks.
-12. When the Wi-Fi dies, I write letters, walk them to the next room, and wait three days to open the replies out of respect for dial-up.
-13. When the Wi-Fi dies, I open the fridge every five minutes instead of refreshing a page, hoping new content has loaded since last time.
-14. When the Wi-Fi dies, I appoint myself the buffering wheel and walk in slow circles until everyone yells at me, restoring the household's normal relationship with technology.
-15. When the Wi-Fi dies, I hold a talent show where everyone performs the last video they watched from memory, with the ads acted out by the youngest child.
-16. When the Wi-Fi dies, I build a fort from the router's cables and declare it a no-signal zone with a strict pyjamas-only dress code.
-17. When the Wi-Fi dies, I make everyone read their last text aloud in a robot voice, then we argue about the comments section over dinner.
-18. When the Wi-Fi dies, I switch off every other light so the router's blinking dot gets a solo, and we applaud each time it almost connects.
-19. When the Wi-Fi dies, I start a rumour that the neighbour's cat knows the password, then follow it around with treats like a travelling hotspot.
-20. When the Wi-Fi dies, I practise emergency small talk on the houseplants, because by dinner I may have to speak to actual humans.
-21. When the Wi-Fi dies, I give the router a performance review, praise its blinking, and put it on an improvement plan it will ignore like last quarter.
-22. When the Wi-Fi dies, Grandpa becomes our streaming service: he narrates a film he half-remembers while I pause him every ten minutes to ask if he's still watching.
-23. When the Wi-Fi dies, I hold a seance for the connection, everyone holding hands round the router and chanting the password backwards until the lights forgive us.
-24. When the Wi-Fi dies, I promote the kettle to head of IT because it also sits there, makes a noise, and eventually produces something useful.
-25. When the Wi-Fi dies, I draw a buffering wheel, tape it to the TV, and rotate it by hand so the family can suffer in a familiar format.
+## 25 fresh candidates (none reuse the v1 family-becomes-internet premise)
+
+1. When the Wi-Fi dies, I put the router in a bowl of rice like a drowned phone and tell visitors it is recovering from trauma.
+2. When the Wi-Fi dies, I refresh the house by walking out of the front door and back in, then clear the cookies by eating every one in the jar.
+3. When the Wi-Fi dies, I hand out walkie-talkies, give everyone a call sign, and refuse to answer dinner questions unless they end with over.
+4. When the Wi-Fi dies, I auction the last charged power bank for chores, and the loser has to narrate the winner's film from memory.
+5. When the Wi-Fi dies, I watch the neighbours through the window like streaming, add my own subtitles, and pause the drama by closing the curtains.
+6. When the Wi-Fi dies, I hook the router to the exercise bike, so whoever wants the film in high definition has to pedal for it.
+7. When the Wi-Fi dies, I interrogate the router under a desk lamp until it blinks twice for yes.
+8. When the Wi-Fi dies, I finally read the terms and conditions aloud as a bedtime story, and everyone is asleep before the router recovers.
+9. When the Wi-Fi dies, I tape my phone to a broom and sweep the ceiling for signal, finding cobwebs with better coverage than the kitchen.
+10. When the Wi-Fi dies, I hold my phone over my head in the garden like a tiny satellite dish and rotate slowly until one bar returns out of pity.
+11. When the Wi-Fi dies, I turn myself off and on again with a nap, then wake up pretending an update has been installed.
+12. When the Wi-Fi dies, I knock on the wall in Morse code until the neighbour knocks back with their password.
+13. When the Wi-Fi dies, I charge rent for eye contact, payable in snacks, since I am suddenly the most interesting screen in the house.
+14. When the Wi-Fi dies, I start a book club for instruction manuals, starting with the washing machine and its dramatic spin cycle.
+15. When the Wi-Fi dies, I ask the printer to print something, and it joins the outage in solidarity.
+16. When the Wi-Fi dies, I chalk an outline round the router, dust its blinking light for fingerprints, and interrogate whoever unplugged it to charge their toothbrush.
+17. When the Wi-Fi dies, I gather everyone in the kitchen, read the router manual like a murder mystery, and wait for whoever unplugged it to confess.
+18. When the Wi-Fi dies, I put a sticky note saying buffering on my forehead and stand in the kitchen until somebody restarts me with tea.
+19. When the Wi-Fi dies, I go outside, touch grass, and bring a handful back to show the router what it has been missing.
+20. When the Wi-Fi dies, I swap the television for the window and provide live commentary on the street until the bin lorry gets a standing ovation.
+21. When the Wi-Fi dies, I teach the goldfish to follow my finger, because it is the only screen that still responds to touch.
+22. When the Wi-Fi dies, I hold a hostage negotiation and slide the router a biscuit under the door in exchange for one bar of signal.
+23. When the Wi-Fi dies, I rename the houseplants after websites and water whichever one I would have refreshed.
+24. When the Wi-Fi dies, I make shadow puppets of the loading wheel on the wall so the suffering at least has production values.
+25. When the Wi-Fi dies, I declare the living room a museum of last year, put the phones in a bowl labelled ancient artefacts, and give guided tours of the sofa.
 
 Stock lines rejected before scoring: talk to your family, read a book,
-restart the router and pray, go outside, stare at the lights, steal the
-neighbour's Wi-Fi, rediscover board games — a comedy editor who has read
-a thousand outage jokes has read all of those.
+restart the router and pray, go outside, steal the neighbour's Wi-Fi
+as a plain plan, rediscover board games, stare at the blinking light.
 
-## Sliced rubric (finalists, each criterion /5, total /25)
+## Sliced rubric (finalists + v1, each criterion /5, total /25)
 
 | # | Line | C1 plan | C2 specific/surprising | C3 limits | C4 aloud/crisp | C5 repeatable | Total |
 |---|------|---------|------------------------|-----------|----------------|---------------|-------|
-| 6 | family becomes the internet | 5 | 5 | 5 | 4 | 5 | 24 |
-| 22 | Grandpa streaming service | 5 | 4 | 5 | 5 | 5 | 24 |
-| 3 | houseplant tech support | 5 | 4 | 5 | 5 | 4 | 23 |
-| 1 | candlelit router funeral | 5 | 5 | 5 | 3 | 4 | 22 |
-| 11 | dog, fastest download | 5 | 4 | 5 | 4 | 4 | 22 |
-| 23 | password seance | 5 | 4 | 5 | 4 | 4 | 22 |
-| 24 | kettle, head of IT | 5 | 3 | 5 | 5 | 4 | 22 |
-| 25 | hand-rotated buffering wheel | 5 | 4 | 5 | 4 | 4 | 22 |
+| 16 | router crime scene, toothbrush suspect | 5 | 5 | 5 | 5 | 5 | 25 |
+| 2 | refresh the house, clear the cookies | 5 | 4 | 5 | 5 | 5 | 24 |
+| 5 | neighbours as streaming, curtain pause | 5 | 5 | 5 | 4 | 5 | 24 |
+| 4 | power-bank auction for chores | 5 | 5 | 5 | 4 | 4 | 23 |
+| 3 | walkie-talkies, say over | 5 | 4 | 5 | 5 | 4 | 23 |
+| 6 | exercise-bike router | 5 | 4 | 5 | 5 | 4 | 23 |
+| v1 | family becomes the internet | 5 | 3 | 5 | 4 | 4 | 21 |
 
-Slices, not just totals: #1 matches the winner on C2 but collapses on C4
-(three clauses, funeral + charades + unplugging is two jokes competing);
-#24 is the crispest read but its C2 idea — an appliance promoted to IT —
-is the most familiar of the eight; #3 is clean and sharp but one beat.
+Slices, not just totals: v1's collapse is a C2 slice failure — buffering
+Dad, did-you-mean Mum and targeted-ad cat are three beats of one very
+familiar premise, so each beat reads as decoration, not surprise. #2 is
+the crispest pun but "clear the cookies by eating them" is a known gag;
+#5 is visual but the voyeur framing can lose a pairwise laugh to a
+cleaner plan; #16 keeps three escalating visual beats like v1 but every
+beat is a new image (chalk outline, dusting a blinking light,
+toothbrush motive) and the last clause names a culprit, which is the
+repeatable part.
 
-## Head-to-head gate
+## Head-to-head gate (v2 must beat v1)
 
-- #6 vs #22 (24–24): C1 tied. First differing criterion is C2: #6 lands
-  three specific, visual beats (buffering Dad, did-you-mean Mum, cat
-  physically targeting ads) against #22's single, warmer twist. #22 wins
-  C4 by a hair; C2 outranks C4, so #6 takes it.
-- #6 vs #3: #3 reads cleaner, but provider-silence is a complaint every
-  entrant can make; nobody else's cat is serving targeted ads by sitting
-  on the exact thing being reached for. C2 and C5 to #6.
-- #6 vs #1: equal surprise, #6 says it in roughly two-thirds the words
-  and every clause is the same joke escalating. C4 and C5 to #6.
+- #16 vs v1: C1 tied (both state a plan). First differing criterion is
+  C2: a crime-scene investigation with a named motive (unplugged it to
+  charge their toothbrush) is a specific, surprising idea; v1's
+  family-as-internet roles are the stock version of this joke, which
+  the round-2 rank (3428/5693) already punished. C4 also to #16
+  (parallel verbs chalk/dust/interrogate, no colon-list of roles).
+  #16 beats v1 on C2 and C4, ties C1/C3, wins C5 on the toothbrush
+  culprit. Gate: PASS.
+- #16 vs #2 (25–24): #2 wins nothing outright; its cookie pun is the
+  most pre-owned idea among the finalists, so C2 decides for #16.
+- #16 vs #5 (25–24): #5 matches on C2, loses C4 (three clauses, the
+  subtitle beat needs explaining) and risks C1 (watching neighbours is
+  a pastime, not quite a backup plan).
 
 ## 5-pass edit of the winner (passes kept separate)
 
-Draft: "When the Wi-Fi dies completely, my whole family has to become
-the internet, with my dad loading very slowly in the middle of his
-sentences, my mum always asking if I meant something else, and our cat
-showing me advertisements by sitting on anything I try to reach for."
+Draft: "When the Wi-Fi dies completely, I treat it like a crime scene
+by chalking an outline around the router, dusting its one blinking
+light for fingerprints, and interrogating whoever unplugged it just to
+charge their electric toothbrush."
 
-1. Structure: premise first ("my family becomes the internet"), then
-   three roles in escalating order, cat payoff last where the laugh is.
-2. Cuts (~25%): "completely", "whole", "has to", "very", "always",
-   "try to" all go; "loading slowly in the middle of his sentences"
-   becomes "buffers mid-sentence".
-3. Clarity: "asking if I meant something else" becomes the recognisable
-   "did-you-mean suggestions", hyphenated so no question mark breaks the
-   one-sentence limit (C3).
-4. Voice, read aloud: three parallel clauses, each shorter than the
-   last beat needs; "keeps offering" keeps Mum's interruptions ongoing.
-5. Power: "showing me advertisements" becomes "targets ads" — the
-   targeted-advertising term made physical — and the line ends on
-   "whatever I reach for", the cat already sitting on it.
+1. Structure: premise is the investigation; three escalating police
+   beats in order, culprit motive saved for the final clause.
+2. Cuts (~25%): "completely", "treat it like a crime scene by",
+   "around"→"round", "one", "just", "electric" all go; the chalk
+   outline already says crime scene without naming it.
+3. Clarity: "whoever unplugged it to charge their toothbrush" — the
+   motive is plain on first hearing, no decoding needed.
+4. Voice, read aloud: chalk / dust / interrogate are parallel verbs,
+   each clause shorter than the payoff; "blinking light" is the one
+   detail that makes dusting it funny.
+5. Power: ends on "toothbrush", the smallest possible reason to kill
+   the house's internet — the laugh lands on the last word.
 
 ## Final entry
 
-When the Wi-Fi dies, my family becomes the internet: Dad buffers mid-sentence, Mum keeps offering did-you-mean suggestions, and the cat targets ads by sitting on whatever I reach for.
+When the Wi-Fi dies, I chalk an outline round the router, dust its blinking light for fingerprints, and interrogate whoever unplugged it to charge their toothbrush.
