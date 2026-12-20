@@ -1,28 +1,31 @@
-"""Wi-Fi Dies, One Sentence: The Funny Backup Plan.
+"""Wi-Fi Dies, One Sentence: The Funny Backup Plan (v2).
 
 The sentence is built in the order the judge reads it: the outage
-premise, the family cast as the internet, then three escalating
-roles — Dad buffering, Mum's did-you-mean suggestions, and the cat
-physically targeting ads as the payoff in the final clause. One
-sentence, at most 240 characters, written to /output/entry.txt.
-Candidate selection, sliced rubric, head-to-heads and the 5-pass
-edit are recorded in CANDIDATES.md.
+premise, then three escalating crime-scene beats — chalk outline,
+dusting the blinking light for fingerprints — and the payoff last,
+the culprit who unplugged the router to charge their toothbrush.
+This replaces the v1 family-becomes-the-internet premise, which fell
+to rank 3428/5693 in round 2. One sentence, at most 240 characters,
+written to /output/entry.txt. Candidate selection, sliced rubric,
+head-to-head gate against v1 and the 5-pass edit are recorded in
+CANDIDATES.md.
 """
 
 import os
 
-PREMISE = "When the Wi-Fi dies, my family becomes the internet:"
-# Each role is one familiar internet behaviour made physical.
-ROLES = (
-    "Dad buffers mid-sentence",
-    "Mum keeps offering did-you-mean suggestions",
+PREMISE = "When the Wi-Fi dies,"
+# Each beat is one police-procedural step applied to a router; the
+# verbs stay parallel so the line reads cleanly aloud.
+BEATS = (
+    "I chalk an outline round the router",
+    "dust its blinking light for fingerprints",
 )
-PAYOFF = "the cat targets ads by sitting on whatever I reach for."
+PAYOFF = "interrogate whoever unplugged it to charge their toothbrush."
 CHARACTER_CAP = 240
 
 
 def entry():
-    return f"{PREMISE} {ROLES[0]}, {ROLES[1]}, and {PAYOFF}"
+    return f"{PREMISE} {BEATS[0]}, {BEATS[1]}, and {PAYOFF}"
 
 
 def main():
